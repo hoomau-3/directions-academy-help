@@ -1,0 +1,248 @@
+
+:root{--bg:#21130E;--bg-deep:#150b08;--gold:#F0C46C;--cream:#E6D8C3;--ink:#101010;--line:rgba(240,196,108,.35)}
+*{box-sizing:border-box}
+html{background:var(--bg-deep)}
+body{margin:0;min-height:100vh;font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--cream);font-size:1.15rem;line-height:1.6;background:radial-gradient(ellipse at 50% 0%,var(--bg) 0%,var(--bg-deep) 70%) fixed}
+a{color:var(--gold)}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;padding:12px 16px;border-bottom:1px solid var(--line);max-width:960px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--gold);font-size:1.35rem;font-weight:700}
+.mono.sm{width:44px;height:44px}
+.top nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+.top nav a{text-decoration:none;color:var(--cream);padding:6px 0;font-size:1.05rem}
+.top nav a:hover{color:var(--gold)}
+main{max-width:760px;margin:0 auto;padding:24px 16px 40px}
+h1{color:var(--gold);font-size:2.1rem;line-height:1.15;margin:.2em 0 .3em;text-shadow:0 3px 12px rgba(0,0,0,.6)}
+h2{color:var(--gold);font-size:1.45rem;margin:1.6em 0 .4em}
+p{margin:.6em 0}
+.hero{text-align:center;padding:12px 0 6px}
+.hero .mono{width:140px;height:140px;margin:0 auto 14px;display:block}
+.hero h1{font-size:2.7rem}
+.tagline{font-size:1.4rem;color:var(--cream)}
+.credit{color:var(--gold);letter-spacing:.04em}
+.albums{display:grid;gap:16px;margin:26px 0}
+@media(min-width:640px){.albums{grid-template-columns:1fr 1fr}}
+.album{display:block;text-decoration:none;color:var(--cream);border:2px solid var(--gold);border-radius:14px;padding:20px 18px;background:rgba(16,16,16,.55)}
+.album:hover,.album:focus{background:rgba(240,196,108,.12)}
+.album strong{display:block;color:var(--gold);font-size:1.6rem;margin-bottom:.25em}
+.album span{font-size:1.05rem}
+.album .go{display:block;margin-top:.7em;color:var(--gold);font-size:.95rem;letter-spacing:.1em;text-transform:uppercase}
+details{border:1px solid var(--line);border-radius:10px;margin:10px 0;background:rgba(16,16,16,.4)}
+summary{cursor:pointer;padding:14px 16px;color:var(--gold);font-size:1.2rem;font-weight:700;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;font-size:1.4rem;line-height:1}
+details[open] summary::after{content:"\2212"}
+details .inner{padding:0 16px 14px}
+.eyebrow{color:var(--gold);letter-spacing:.14em;text-transform:uppercase;font-size:.9rem}
+.btn{display:inline-block;padding:12px 20px;border-radius:999px;border:2px solid var(--gold);color:var(--gold);text-decoration:none;font-weight:700;margin:6px 8px 6px 0;font-size:1.05rem}
+.btn.solid{background:var(--gold);color:var(--ink)}
+.btn:hover{filter:brightness(1.15)}
+.muted{opacity:.8;font-size:1rem}
+ol.songs,ul.plain{list-style:none;padding:0;margin:14px 0}
+ol.songs li{counter-increment:s;border:1px solid var(--line);border-radius:10px;margin:8px 0;background:rgba(16,16,16,.4)}
+ol.songs{counter-reset:s}
+ol.songs a{display:block;padding:12px 14px 12px 52px;text-decoration:none;color:var(--cream);position:relative}
+ol.songs a::before{content:counter(s);position:absolute;left:14px;top:12px;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold);text-align:center;line-height:25px;font-size:.95rem}
+ol.songs a:hover{background:rgba(240,196,108,.1)}
+ol.songs b{color:var(--gold);display:block;font-size:1.2rem}
+ol.songs i{font-size:.98rem;opacity:.85}
+.video{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden;border:1px solid var(--line);margin:14px 0}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.lyrics p{margin:0 0 1.2em;font-size:1.2rem;line-height:1.55}
+.lyrics .sec{margin:1.6em 0 .3em;color:var(--gold);font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.lyrics .note{font-style:italic;color:var(--gold);opacity:.85}
+.pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:26px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+.crumbs{font-size:.95rem;opacity:.85}
+.crumbs a{color:var(--cream)}
+footer{max-width:760px;margin:0 auto;padding:22px 16px 40px;text-align:center;border-top:1px solid var(--line)}
+footer p{margin:.3em 0}
+.tag{color:var(--gold);font-size:1.15rem}
+.small{font-size:.9rem;opacity:.7}
+.lyrics-index h2{margin-top:1.4em}
+.lyrics-index ul{list-style:none;padding:0}
+.lyrics-index li{padding:5px 0}
+
+.album{display:flex;gap:16px;align-items:center}.album .tile{flex:0 0 96px;width:96px;height:96px;border-radius:10px;object-fit:cover}.album .tt{flex:1;min-width:0}
+.intro{display:grid;gap:18px;margin:14px 0 6px}
+@media(min-width:640px){.intro{grid-template-columns:1.2fr 1fr;align-items:start}}
+.intro>div>p:first-child{margin-top:0}
+.care{border:2px solid var(--gold);border-radius:14px;padding:16px 18px;background:rgba(240,196,108,.09);font-size:1rem;line-height:1.5}
+.care h2{margin:0 0 .35em;font-size:1.2rem}
+.care p{margin:.5em 0}
+.care ul{list-style:none;padding:0;margin:.5em 0}
+.care li{padding:5px 0;border-top:1px solid var(--line)}
+.care .small{margin-bottom:0}
+.send{margin:18px 0 8px}
+.sendbtn{font-family:inherit;cursor:pointer;font-size:1.2rem;padding:14px 26px;margin:0}
+.sendbox{border:2px solid var(--gold);border-radius:14px;padding:16px 18px;margin:12px 0 4px;background:rgba(240,196,108,.09)}
+.sendbox p{margin:.2em 0 .6em}
+.sendbox .btn{font-family:inherit;cursor:pointer;background:none}
+.sendbox .btn.solid{background:var(--gold)}
+.sendmsg{color:var(--gold);font-weight:700;min-height:1.6em;margin:.4em 0 0}
+.teach{border-left:6px solid var(--gold);background:rgba(240,196,108,.07);border-radius:0 14px 14px 0;padding:8px 20px 14px;margin:26px 0}
+.teach h2{margin:.6em 0 .2em}
+.teach .stageline{font-style:italic;opacity:.75;margin:.2em 0 .7em}
+.teach ul{margin:.4em 0 .2em;padding-left:1.2em}
+.teach li{margin:.4em 0}
+.subbox{border:2px solid var(--gold);border-radius:14px;padding:18px 18px 10px;margin:28px 0;background:rgba(240,196,108,.09);text-align:center}
+.subbox h2{margin:0 0 .25em}
+.subbox p{margin:.3em 0 .8em}
+.subbox iframe{width:100%;max-width:480px;height:150px;border:none;background:transparent;border-radius:8px}
+
+.who{text-align:center;font-size:1.25rem;max-width:34em;margin:6px auto 18px}
+.doors{display:grid;gap:14px;margin:10px 0 30px}
+@media(min-width:700px){.doors{grid-template-columns:1fr 1fr}}
+.door{display:block;border:2px solid var(--gold);border-radius:14px;padding:18px;text-decoration:none;background:rgba(240,196,108,.07)}
+.door:hover{background:rgba(240,196,108,.16)}
+.door b{display:block;font-size:1.15rem;margin-bottom:.35em}
+.door span{opacity:.8;font-size:.95rem}
+.featured{margin:0 0 10px}
+.featured h2{text-align:center}
+.featured .cap{text-align:center;margin-top:8px}
+
+.door.me{grid-column:1/-1;text-align:center}
+.agerow{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
+.agerow a{border:1px solid var(--gold);border-radius:999px;padding:7px 14px;text-decoration:none;font-size:.95rem}
+.agerow a:hover{background:rgba(240,196,108,.18)}
+
+.printbtn{margin:10px 0}
+@media print{
+header.top,footer,.subbox,.video,.send,.sendbox,.pn,.doors,.featured,.printbtn,.crumbs{display:none!important}
+body{background:#fff!important;color:#000}
+a{color:#000;text-decoration:none}
+h1,h2,h3,b,strong,.eyebrow{color:#000}
+.teach,.care,.gtable td,.gtable th{border-color:#777!important;background:#fff!important}
+.gtable{page-break-inside:auto}
+.grow{page-break-inside:avoid}
+}
+.gtable{width:100%;border-collapse:collapse;margin:14px 0}
+.gtable th,.gtable td{border:1px solid rgba(240,196,108,.45);padding:10px 12px;text-align:left;vertical-align:top}
+.gtable th{background:rgba(240,196,108,.12)}
+.qs{margin:.3em 0 0;padding-left:1.1em}
+.qs li{margin:.3em 0}
+.book{border:1px solid var(--line);border-radius:14px;padding:22px 20px;margin:36px 0;text-align:center}
+.book h2{margin:0 0 .25em}
+.book p{margin:.3em 0 .9em}
+
+.top .navedu{margin-left:auto;border:1px solid var(--gold);border-radius:999px;padding:6px 14px;color:var(--gold);text-decoration:none;font-weight:600;font-size:1rem}
+.top .navedu:hover{background:var(--gold);color:var(--bg-deep)}
+.top nav{flex-basis:100%}
+.teach .teachlink{margin-top:14px;font-size:.95rem}
+
+.ccnote{font-size:.95rem;opacity:.85;margin:.5em 0 .2em;text-align:center}
+.ccnote b{border:1px solid currentColor;border-radius:4px;padding:0 4px;font-size:.85em}
+
+/* Larger tap areas for small text links (D11), same look */
+footer a,.crumbs a{display:inline-block;padding:12px 6px;margin:-12px -6px}
+
+/* Listen without video (L9) */
+.listen{margin:16px 0 6px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:rgba(240,196,108,.06)}
+.listenlabel{margin:0 0 8px;color:var(--gold);font-size:.9rem;letter-spacing:.12em;text-transform:uppercase}
+.listen audio{width:100%;height:44px;display:block}
+
+/* How the Music Was Made: step path */
+.hmm .intro{font-size:1.2rem;font-style:italic;margin:0 0 18px}
+.hmm .ctl{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 16px}
+.hmm button{font:inherit;font-size:1rem;min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid var(--gold);background:none;color:var(--gold);cursor:pointer}
+.hmm button:focus-visible,.hmm summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.hmm ol.path{list-style:none;margin:0;padding:0;position:relative}
+.hmm ol.path::before{content:"";position:absolute;left:23px;top:10px;bottom:10px;width:2px;background:linear-gradient(var(--gold),rgba(240,196,108,.15))}
+.hmm .phase{margin:22px 0 10px 60px;color:var(--gold);font-size:.95rem;opacity:.9}
+.hmm .step{position:relative;margin:0 0 12px}
+.hmm summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:48px 1fr 26px;gap:12px;align-items:center;padding:8px 6px 8px 0;min-height:56px}
+.hmm summary::-webkit-details-marker{display:none}
+.hmm .num{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:1.25rem;background:var(--bg-deep);color:var(--gold);border:2px solid var(--gold);position:relative;z-index:1;transition:background .25s,color .25s}
+.hmm .inspire .num,.hmm details[open] .num{background:var(--gold);color:var(--bg-deep)}
+.hmm details[open] .num{box-shadow:0 0 0 6px rgba(240,196,108,.15)}
+.hmm .txt{min-width:0}
+.hmm .txt b{display:block;color:var(--gold);font-size:1.25rem;line-height:1.25}
+.hmm .txt i{display:block;font-size:1rem;opacity:.85;line-height:1.35;margin-top:2px}
+.hmm .chev{width:12px;height:12px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(45deg);justify-self:center;transition:transform .25s}
+.hmm details[open] .chev{transform:rotate(225deg)}
+.hmm .body{margin:6px 0 8px 60px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:rgba(240,196,108,.06)}
+.hmm .body p{margin:0 0 .8em}.hmm .body p:last-child{margin:0}
+.hmm .meta{font-size:.92rem;opacity:.9;border-bottom:1px solid var(--line);padding-bottom:8px}
+.hmm .meta span{display:block;color:var(--gold);font-weight:700}
+.hmm .aside{margin:26px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;font-size:1rem}
+@media (prefers-reduced-motion:reduce){.hmm *{transition:none!important}}
+.hmm details{border:0;border-radius:16px;margin:0;background:none}
+.hmm summary::after{content:none}
+.hmm summary{font-size:inherit;font-weight:400}
+.hmm details[open] summary::after{content:none}
+.hmm summary{color:var(--cream)}
+
+/* Song Moods page */
+.for{font-style:italic;opacity:.85;margin-top:0}
+.moodlist{list-style:none;margin:0 0 10px;padding:0}
+.moodlist li{border-bottom:1px solid var(--line);padding:12px 0}
+.moodlist a{display:inline-block;font-size:1.2rem;font-weight:700;padding:4px 0}
+.moodlist .mood{display:block;font-style:italic;font-size:1.1rem}
+.moodlist .det{display:block;font-size:.95rem;opacity:.8}
+/* How the Music Was Made: hook, 1991 and Today, partners */
+.hook{font-size:1.25rem;font-style:italic}
+.then-now{margin:12px 0 16px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.tn-head,.tn-row{display:grid;grid-template-columns:1fr 1fr}
+.tn-head span{padding:10px 12px;color:var(--gold);font-weight:700;font-size:1.15rem;background:rgba(240,196,108,.08)}
+.tn-head span+span,.tn-row p[role=cell]+p[role=cell]{border-left:1px solid var(--line)}
+.tn-row{border-top:1px solid var(--line)}
+.tn-row p{margin:0;padding:10px 12px;font-size:1rem;line-height:1.45}
+.tn-row .tn-label{grid-column:1/-1;padding-bottom:0;color:var(--gold);font-weight:700;font-size:.95rem}
+.tn-row p[role=cell]{padding-top:4px}
+.partners{padding-left:1.1em}.partners li{margin:0 0 .6em}.partners b{color:var(--gold)}
+/* About the Author */
+.hero{margin:12px 0 18px}.hero img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.hero figcaption{font-size:.9rem;opacity:.8;font-style:italic;margin-top:6px;text-align:center}
+.authorlink{margin-top:24px;padding:12px 16px;border:1px solid var(--line);border-radius:14px}
+/* Go deeper: essay and stage guide */
+.godeeper{margin:14px 0 10px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:rgba(240,196,108,.06)}
+.godeeper .gdlabel{margin:0 0 6px;color:var(--gold);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.85rem}
+.godeeper p{margin:0 0 8px}.godeeper p:last-child{margin:0}
+.godeeper a,.godeeper-inline a{display:inline-block;padding:4px 0}
+/* Awakenings */
+.prologue{margin:20px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:rgba(240,196,108,.06)}
+.prologue h2{margin-top:0}
+.stylefeel{padding:10px 14px;border-left:3px solid var(--gold);background:rgba(240,196,108,.06);border-radius:6px}
+.bandlist{padding-left:1.1em}.bandlist li{margin:0 0 .5em}.bandlist b{color:var(--gold)}
+
+/* More menu (2026-11-27) */
+.top nav{align-items:center}
+.navmore{position:relative;border:0;border-radius:0;margin:0;background:none}
+.navmore summary{padding:6px 0;font-size:1.05rem;font-weight:400;color:var(--cream)}
+.navmore summary::after{content:"\25BE";float:none;font-size:.9rem;margin-left:5px}
+.navmore[open] summary::after{content:"\25B4"}
+.navmore summary:hover,.navmore[open] summary{color:var(--gold)}
+.navpanel{position:absolute;right:0;top:100%;z-index:20;min-width:240px;margin-top:6px;padding:6px 0;border:1px solid var(--gold);border-radius:12px;background:var(--bg-deep);box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.top nav .navpanel a{display:block;padding:11px 16px;color:var(--cream)}
+.top nav .navpanel a:hover{background:rgba(240,196,108,.12);color:var(--gold)}
+@media(max-width:560px){.navpanel{right:auto;left:0}}
+
+/* Home: path boxes (2026-11-27) */
+.paths{display:grid;gap:14px;margin:10px 0 24px}
+.path{border:2px solid var(--gold);border-radius:14px;background:rgba(240,196,108,.07)}
+.path>a{display:block;padding:18px 18px 10px;text-decoration:none}
+.path>a:hover{background:rgba(240,196,108,.12);border-radius:12px 12px 0 0}
+.path>a b{display:block;font-size:1.2rem;margin-bottom:.3em}
+.path>a span{opacity:.85;font-size:1rem;color:var(--cream)}
+.path details{border:0;border-top:1px solid var(--line);border-radius:0 0 12px 12px;margin:0;background:none}
+.path summary{font-size:1rem;padding:10px 18px;font-weight:600}
+.path .inner p{margin:.5em 0}
+.path .inner .btn{margin-top:.6em}
+.path .agerow{justify-content:flex-start;margin:10px 0 4px}
+.path.me{text-align:center}
+.path.me .agerow{justify-content:center;padding:0 14px 14px}
+.edubox{display:block;text-align:center;border:2px solid var(--gold);border-radius:14px;padding:16px 18px;margin:0 0 28px;background:rgba(240,196,108,.14);text-decoration:none;font-size:1.15rem}
+.edubox b{display:block}
+.edubox span{color:var(--cream);font-size:1rem}
+.edubox:hover{background:rgba(240,196,108,.22)}
+
+/* Find Your Stage (2026-11-27) */
+.stagecards{list-style:none;padding:0;margin:10px 0 24px}
+.stagecards li{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0;background:rgba(240,196,108,.06);scroll-margin-top:16px}
+.stagecards li:target{border:2px solid var(--gold);background:rgba(240,196,108,.14)}
+.stagecards .age{color:var(--gold);font-weight:700;font-size:1.25rem;margin:0}
+.stagecards .sname{margin:.1em 0 .4em;opacity:.85}
+.stagecards .q{font-style:italic;font-size:1.15rem;margin:.3em 0 .6em}
+.stagecards .btn{font-size:1rem;padding:9px 16px}
+.feelinfo{margin:10px 0}
+
+/* compact album list on phones (28 Nov 2026) */
+@media(max-width:639px){.albums{gap:10px;margin:18px 0}.album{padding:10px 12px;gap:12px;border-width:1.5px;border-radius:12px}.album .tile{flex:0 0 64px;width:64px;height:64px;border-radius:8px}.album strong{font-size:1.2rem;margin-bottom:.1em}.album span{font-size:.95rem;line-height:1.35}.album .go{display:none}}
