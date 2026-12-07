@@ -1,0 +1,11 @@
+.choices{display:flex;flex-direction:column;gap:10px;margin:14px 0}
+.choice{display:block;text-decoration:none;color:var(--cream);border:2px solid var(--gold);border-radius:14px;padding:14px 16px;background:rgba(16,16,16,.45)}
+.choice:hover,.choice:focus{background:rgba(240,196,108,.12)}
+.choice strong{display:block;color:var(--gold);font-size:1.15rem;font-weight:600}
+.choice span{display:block;font-size:.95rem;opacity:.85}
+.choice span:empty{display:none}
+.choice.dim{border:1px solid var(--line);background:rgba(16,16,16,.25)}
+.choice.dim strong{color:var(--cream);opacity:.8}
+.q{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0}
+.q b{color:var(--gold)}
+h1.qtitle{font-size:1.75rem}
